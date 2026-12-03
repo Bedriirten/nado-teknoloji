@@ -219,7 +219,7 @@ function HeroMineralScene() {
       <div className="mineral-route mineral-route-b">
         <span className="mineral-runner mineral-runner-b">
           <Image
-            src="/tsukuyomi.png"
+            src="/nado-tsukuyomi.png"
             alt=""
             width={18}
             height={18}
@@ -230,7 +230,7 @@ function HeroMineralScene() {
       <div className="mineral-route mineral-route-c">
         <span className="mineral-runner mineral-runner-c">
           <Image
-            src="/tsukuyomi.png"
+            src="/nado-tsukuyomi.png"
             alt=""
             width={18}
             height={18}
@@ -241,7 +241,7 @@ function HeroMineralScene() {
       <div className="mineral-route mineral-route-d">
         <span className="mineral-runner mineral-runner-d">
           <Image
-            src="/tsukuyomi.png"
+            src="/nado-tsukuyomi.png"
             alt=""
             width={18}
             height={18}
