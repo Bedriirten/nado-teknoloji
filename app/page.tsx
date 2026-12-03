@@ -208,7 +208,7 @@ function HeroMineralScene() {
       <div className="mineral-route mineral-route-a">
         <span className="mineral-runner mineral-runner-a">
           <Image
-            src="/tsukuyomi.png"
+            src="/nado-tsukuyomi.png"
             alt=""
             width={18}
             height={18}
